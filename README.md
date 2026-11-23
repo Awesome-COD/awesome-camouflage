@@ -11,7 +11,7 @@
 # <p align=center>`Awesome List for Camouflaged Object Detection (COD)`
 
 
-:loudspeaker:<strong>Last updated: 2026.11.12</strong>
+:loudspeaker:<strong>Last updated: 2026.11.23</strong>
 
 - [10/2026] Update with NeurIPS2026 papers.
 - [09/2026] Update with ACMMM2026 papers.
@@ -110,6 +110,9 @@
 
 | **Task** | **Release** | **Pub.** | **Title** |    **Links**   |
 | :--------: | :------------: | :------: | :-------: | :------------: |
+|:blue_square: `COD`| `2026/Nov` | `arXiv` | Beyond Restoration: Content-Degradation Factor Unfolding for Real-World Concealed Object Segmentation <br> <sup><sub>*Rihan Zhang, Fengyang Xiao, Yuhan Chen, Sina Farsiu*</sub></sup> | [Paper](https://arxiv.org/pdf/2611.25239v1) Code |
+|:blue_square: `COD`| `2026/Nov` | `arXiv` | SegDis: Foreground Segmentation Followed by Type Discrimination for Salient and Camouflaged Object Detection <br> <sup><sub>*Dingning Luo, Shuo Dou, Tong Jiang, Zhenhua Duan, Jiachen Zhu, Xianfeng Li*</sub></sup> | [Paper](https://arxiv.org/pdf/2611.11378v2) Code |
+|:blue_square: `COD`| `2026/Nov` | `arXiv` | BiRefNet-V2: Rethinking Bilateral Reference for High-Resolution Dichotomous Image Segmentation <br> <sup><sub>*Peng Zheng, Deng-Ping Fan, Binglu Wang, Nicu Sebe*</sub></sup> | [Paper](https://arxiv.org/pdf/2611.11272v1) Code |
 |:blue_square: `COD`| `2026/Oct` | `arXiv` | AxisQ: Depth-Adaptive Channel--Frequency Quantization for Camouflaged Object Detection <br> <sup><sub>*Chi Ruan, Tianqi Li, Xin He, Xue Geng, Ming-Ming Cheng, Yun Liu*</sub></sup> | [Paper](https://arxiv.org/pdf/2610.36844v1) [Code](https://github.com/chi558/AxisQ) |
 |:white_large_square:<br> `CX` | `2026/Oct` | `arXiv` | Concentration, Not Uncertainty: Why Targeted Synthetic Data Doesn't Help Camouflaged Object Detection <br> <sup><sub>*Akshat Dobhal, Sanjay Singh*</sub></sup> | [Paper](https://arxiv.org/pdf/2610.09807v1) Code |
 |:blue_square: `COD`| `2026/Sep` | `NeurIPS` | Referring and Reasoning Camouflaged Object Segmentation in Audio-Visual Scenes <br> <sup><sub>*Tianxin Han, Qing Dong, Xingwei Wang, Jie Jia*</sub></sup> | [Paper](https://nips.cc/Conferences/2026/Schedule?showEvent=155657) Code |
