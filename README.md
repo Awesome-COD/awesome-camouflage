@@ -11,7 +11,7 @@
 # <p align=center>`Awesome List for Camouflaged Object Detection (COD)`
 
 
-:loudspeaker:<strong>Last updated: 2026.11.23</strong>
+:loudspeaker:<strong>Last updated: 2026.12.05</strong>
 
 - [10/2026] Update with NeurIPS2026 papers.
 - [09/2026] Update with ACMMM2026 papers.
@@ -110,6 +110,9 @@
 
 | **Task** | **Release** | **Pub.** | **Title** |    **Links**   |
 | :--------: | :------------: | :------: | :-------: | :------------: |
+|:white_large_square:<br> `CX` | `2026/Nov` | `arXiv` | DreamCount: Imagine Before You Count <br> <sup><sub>*HaoYuan Ma, Shuai Deng, Taolue Meng, Li Zhang, Daizong Liu, Jianjun Li, Jie Gao, Zhiyuan Ma*</sub></sup> | [Paper](https://arxiv.org/pdf/2611.39427v1) Code |
+|:blue_square: `COD`| `2026/Nov` | `arXiv` | Look Where Camouflage Breaks: Concealment-Guided Observation for Camouflaged Object Detection <br> <sup><sub>*Dingming Zhang, Fengyang Xiao, Jingjia Feng, Chunming He, Sina Farsiu*</sub></sup> | [Paper](https://arxiv.org/pdf/2611.31392v1) Code |
+|:white_large_square:<br> `CX` | `2026/Nov` | `arXiv` | Task-Conditioned Detail Allocation for Synthetic Segmentation Data <br> <sup><sub>*Chunming He, Dingming Zhang, Jifan Zhang, Yuhan Dong, Longxiang Tang, Youwei Pang, Xiaoqi Zhao, Fengyang Xiao, Sina Farsiu*</sub></sup> | [Paper](https://arxiv.org/pdf/2611.28841v1) Code |
 |:blue_square: `COD`| `2026/Nov` | `arXiv` | Beyond Restoration: Content-Degradation Factor Unfolding for Real-World Concealed Object Segmentation <br> <sup><sub>*Rihan Zhang, Fengyang Xiao, Yuhan Chen, Sina Farsiu*</sub></sup> | [Paper](https://arxiv.org/pdf/2611.25239v1) Code |
 |:blue_square: `COD`| `2026/Nov` | `arXiv` | SegDis: Foreground Segmentation Followed by Type Discrimination for Salient and Camouflaged Object Detection <br> <sup><sub>*Dingning Luo, Shuo Dou, Tong Jiang, Zhenhua Duan, Jiachen Zhu, Xianfeng Li*</sub></sup> | [Paper](https://arxiv.org/pdf/2611.11378v2) Code |
 |:blue_square: `COD`| `2026/Nov` | `arXiv` | BiRefNet-V2: Rethinking Bilateral Reference for High-Resolution Dichotomous Image Segmentation <br> <sup><sub>*Peng Zheng, Deng-Ping Fan, Binglu Wang, Nicu Sebe*</sub></sup> | [Paper](https://arxiv.org/pdf/2611.11272v1) Code |
