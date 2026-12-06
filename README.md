@@ -8,7 +8,7 @@
     <img src="https://img.shields.io/github/last-commit/Awesome-COD/awesome-cod" alt="GitHub last commit">
 </p>
 
-# <p align=center>`Awesome List for Camouflaged Object Detection (COD)`
+# <p align=center>`Awesome List for Camouflaged`
 
 
 :loudspeaker:<strong>Last updated: 2026.12.05</strong>
