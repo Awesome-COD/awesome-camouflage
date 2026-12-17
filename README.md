@@ -11,7 +11,7 @@
 # <p align=center>`Awesome List for Camouflage`
 
 
-:loudspeaker:<strong>Last updated: 2026.12.05</strong>
+:loudspeaker:<strong>Last updated: 2026.12.17</strong>
 
 - [10/2026] Update with NeurIPS2026 papers.
 - [09/2026] Update with ACMMM2026 papers.
@@ -110,6 +110,10 @@
 
 | **Task** | **Release** | **Pub.** | **Title** |    **Links**   |
 | :--------: | :------------: | :------: | :-------: | :------------: |
+|:blue_square: `COD`| `2026/Dec` | `arXiv` | Mask First, Attribute Second: Training-free Joint Salient and Camouflaged Object Detection <br> <sup><sub>*Zhuo Dong, Chenxu Zhang, Lei Zhang*</sub></sup> | [Paper](https://arxiv.org/pdf/2612.19573v1) Code |
+|:blue_square: `COD`| `2026/Dec` | `arXiv` | CamoPoint: Learning Mask-Aware Corrective Point Prompting for Camouflaged Object Detection <br> <sup><sub>*Yanfeng Liu, Qiwei Ma, Quanlin Chen, Xichuan Zhang, Ke Yang, Puhong Duan, Xudong Kang*</sub></sup> | [Paper](https://arxiv.org/pdf/2612.18055v1) Code |
+|:white_large_square:<br> `CX`| `2026/Dec` | `arXiv` | Where Is the Bird? A Benchmark for Camouflaged Bird Detection in Ecological Conservation <br> <sup><sub>*Henry O. Velesaca, Luigi Miranda, Angel D. Sappa*</sub></sup> | [Paper](https://arxiv.org/pdf/2612.09283v2) Code |
+|:blue_square: `COD`| `2026/Dec` | `arXiv` | SAMTeacher: Student-Conditioned Online Pseudo-Label Regeneration for Weakly Supervised Camouflaged Object Detection <br> <sup><sub>*Xinglin Han, Qing Zhang, Luyang Tian, Jiayun Wu*</sub></sup> | [Paper](https://arxiv.org/pdf/2612.08905v1) Code |
 |:white_large_square:<br> `CX` | `2026/Nov` | `arXiv` | DreamCount: Imagine Before You Count <br> <sup><sub>*HaoYuan Ma, Shuai Deng, Taolue Meng, Li Zhang, Daizong Liu, Jianjun Li, Jie Gao, Zhiyuan Ma*</sub></sup> | [Paper](https://arxiv.org/pdf/2611.39427v1) Code |
 |:blue_square: `COD`| `2026/Nov` | `arXiv` | Look Where Camouflage Breaks: Concealment-Guided Observation for Camouflaged Object Detection <br> <sup><sub>*Dingming Zhang, Fengyang Xiao, Jingjia Feng, Chunming He, Sina Farsiu*</sub></sup> | [Paper](https://arxiv.org/pdf/2611.31392v1) Code |
 |:white_large_square:<br> `CX` | `2026/Nov` | `arXiv` | Task-Conditioned Detail Allocation for Synthetic Segmentation Data <br> <sup><sub>*Chunming He, Dingming Zhang, Jifan Zhang, Yuhan Dong, Longxiang Tang, Youwei Pang, Xiaoqi Zhao, Fengyang Xiao, Sina Farsiu*</sub></sup> | [Paper](https://arxiv.org/pdf/2611.28841v1) Code |
